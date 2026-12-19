@@ -180,29 +180,6 @@ A small-business owner in Iași takes **3 photos** and writes a few lines. The A
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center">
-
-### 🌦️ WeatherWear
-<a href="https://github.com/alexandru-rusuu/weather_travel_app"><img src="https://img.shields.io/badge/source-public-4ade80?style=flat-square&labelColor=0b0716&logo=github"/></a>
-<img src="./assets/projects/weatherwear.anim.webp" height="420" alt="WeatherWear"/>
-
-</td>
-<td width="50%" valign="top">
-
-<br/>
-
-Android app that shows the weather and tells you **what to wear today**, and builds a **packing list** for a trip from the forecast at the destination.
-
-- Outfit and packing suggestions from **Gemini**, with built-in rules as a fallback when the AI is unavailable
-- 16-day forecast and city search from **Open-Meteo**
-- Accounts and trips in **Firebase**, synced live and available offline
-- Morning notification with the outfit of the day (WorkManager)
-- Material 3, light and dark theme
-
-<img src="https://img.shields.io/badge/Kotlin-0b0716?style=flat-square&logo=kotlin&logoColor=7F52FF"/> <img src="https://img.shields.io/badge/Android-0b0716?style=flat-square&logo=android&logoColor=3DDC84"/> <img src="https://img.shields.io/badge/Gemini-0b0716?style=flat-square&logo=googlegemini&logoColor=8E75B2"/> <img src="https://img.shields.io/badge/Firebase-0b0716?style=flat-square&logo=firebase&logoColor=FFCA28"/> <img src="https://img.shields.io/badge/Material%203-0b0716?style=flat-square&logo=materialdesign&logoColor=757575"/>
-</td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 📡 AetherisNET

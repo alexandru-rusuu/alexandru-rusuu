@@ -1,0 +1,5 @@
+# The original photo and its cut-out mask stay local: only the ASCII grid (assets/face.json) is published.
+assets/photo.png
+assets/mask.png
+node_modules/
+__pycache__/

@@ -1,0 +1,59 @@
+{
+  "contributions": 222,
+  "commits": 137,
+  "thisYear": 221,
+  "current": 3,
+  "longest": 4,
+  "added": 24747,
+  "removed": 1807,
+  "repos": 25,
+  "privateCount": 8,
+  "publicCount": 17,
+  "stars": 6,
+  "prs": 71,
+  "issues": 0,
+  "followers": 3,
+  "languages": [
+    {
+      "name": "GDScript",
+      "color": "#355570",
+      "pct": 49.38449809212572
+    },
+    {
+      "name": "Python",
+      "color": "#3572A5",
+      "pct": 30.010921952839002
+    },
+    {
+      "name": "TypeScript",
+      "color": "#3178c6",
+      "pct": 10.756263225888265
+    },
+    {
+      "name": "Kotlin",
+      "color": "#A97BFF",
+      "pct": 1.741271023823551
+    },
+    {
+      "name": "GDShader",
+      "color": "#478CBF",
+      "pct": 1.6679039449362734
+    },
+    {
+      "name": "JavaScript",
+      "color": "#f1e05a",
+      "pct": 1.530559452321636
+    },
+    {
+      "name": "C++",
+      "color": "#f34b7d",
+      "pct": 1.2905891117751025
+    },
+    {
+      "name": "Other",
+      "color": "#5b5270",
+      "pct": 3.483973063439352
+    }
+  ],
+  "updated": "2026-12-19T12:20:40.955Z"
+}
